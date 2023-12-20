@@ -6,10 +6,11 @@
 > /vfix reload - Reload configurations
 
 ## Permissions
-vfix.alerts - See alerts when someone try to use some exploits
+> vfix.alerts - See alerts when someone try to use some exploits
 
-***
-vfix.reload - Execute /vfix reload command
+> vfix.reload - Execute /vfix reload command
 
 ## Placeholders
 At the moment there are no placeholders.
+
+***
