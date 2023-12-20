@@ -1,6 +1,8 @@
 ## Commands
 > /vfix - Main command
+
 > /vfix help - See what our plugin can do
+
 > /vfix reload - Reload configurations
 
 ## Permissions
